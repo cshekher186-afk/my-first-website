@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Business Website</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#f4f6fb;
+color:#222;
+}
+header{
+background:#111827;
+color:white;
+padding:25px;
+text-align:center;
+}
+header h1{margin:0}
+.hero{
+text-align:center;
+padding:65px 20px;
+background:linear-gradient(135deg,#2563eb,#7c3aed);
+color:white;
+}
+.hero h2{font-size:32px}
+.btn{
+display:inline-block;
+background:#16a34a;
+color:white;
+padding:14px 25px;
+border-radius:8px;
+text-decoration:none;
+margin-top:15px;
+}
+section{
+padding:30px 20px;
+text-align:center;
+}
+.card{
+background:white;
+padding:25px;
+margin:15px auto;
+max-width:400px;
+border-radius:12px;
+box-shadow:0 3px 12px #ddd;
+}
+footer{
+background:#111827;
+color:white;
+padding:20px;
+text-align:center;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>MY BUSINESS</h1>
+<p>Welcome to Our Website</p>
+</header>
+
+<div class="hero">
+<h2>Grow Your Business Online</h2>
+<p>हमारी सेवाएँ आपके लिए हमेशा उपलब्ध हैं।</p>
+<a class="btn" href="#contact">Contact Us</a>
+</div>
+
+<section>
+<h2>Our Services</h2>
+<div class="card">
+<h3>Web Design</h3>
+<p>Professional Website Design</p>
+</div>
+<div class="card">
+<h3>Online Business</h3>
+<p>Grow your business online.</p>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<p>हमसे संपर्क करें।</p>
+<a class="btn" href="https://wa.me/91XXXXXXXXXX">
+WhatsApp Now
+</a>
+</section>
+
+<footer>
+<p>© 2026 My Business. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
